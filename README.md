@@ -1,1 +1,0 @@
-# Ascii-of-Indira-Gandhi
